@@ -1,3 +1,24 @@
+This repository is MARS at upstream commit `1cacc52`, plus one fix.
+
+The MIPS X-Ray tool coloured the I-type datapath wrongly. The output of the
+write-register MUX showed the rd path, the RegDst control wire was drawn active
+and the ALUSrc wire inactive. All three are wrong for an instruction such as
+`addiu`, where RegDst is 0 and ALUSrc is 1. Eleven colour values in
+`MipsXRayOpcode.xml` were corrected.
+
+Where to look:
+
+* [xray-fix/](xray-fix/) explains the three bugs, lists every changed line and
+  shows before and after images of the datapath. Written in Vietnamese.
+* [Commit 9923a4a](https://github.com/Dkinddd/mars-xray-itype-fix/commit/9923a4a)
+  is the diff on its own.
+* [xray_test.asm](xray_test.asm) is a short program for checking the fix in the
+  X-Ray window.
+
+The original MARS README follows.
+
+---
+
 # MARS
 MARS (official) MIPS Assembler and Runtime Simulator
 
