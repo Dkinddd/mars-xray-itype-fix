@@ -1,0 +1,79 @@
+diff --git a/MipsXRayOpcode.xml b/MipsXRayOpcode.xml
+index db774f2..5071048 100644
+--- a/MipsXRayOpcode.xml
++++ b/MipsXRayOpcode.xml
+@@ -1099,7 +1099,7 @@
+ 		<name>*SIG_CTRL_MUXA1</name>
+ 		<init>364</init>
+ 		<end>341</end>
+-		<color_Itype>255#000#000</color_Itype>
++		<color_Itype>100#100#100</color_Itype>
+ 		<color_Rtype>255#0#0</color_Rtype>
+ 		<color_Jtype>100#100#100</color_Jtype>
+ 		<color_LOADtype>100#100#100</color_LOADtype>
+@@ -1204,11 +1204,11 @@
+ 		<name>*SIG_CTRL_MUXD</name>
+ 		<init>410</init>
+ 		<end>565</end>
+-		<color_Itype>100#100#100</color_Itype>
++		<color_Itype>255#0#0</color_Itype>
+ 		<color_Rtype>100#100#100</color_Rtype>
+ 		<color_Jtype>100#100#100</color_Jtype>
+-		<color_LOADtype>100#100#100</color_LOADtype>
+-		<color_STOREtype>100#100#100</color_STOREtype>
++		<color_LOADtype>255#0#0</color_LOADtype>
++		<color_STOREtype>255#0#0</color_STOREtype>
+ 		<color_BRANCHtype>100#100#100</color_BRANCHtype>
+ 		<other_axis>263</other_axis>
+ 		<isMovingXaxis>true</isMovingXaxis>
+@@ -1234,7 +1234,7 @@
+ 		<name>*SIG_CTRL_MUXA2</name>
+ 		<init>267</init>
+ 		<end>439</end>
+-		<color_Itype>255#000#000</color_Itype>
++		<color_Itype>100#100#100</color_Itype>
+ 		<color_Rtype>255#0#0</color_Rtype>
+ 		<color_Jtype>100#100#100</color_Jtype>
+ 		<color_LOADtype>100#100#100</color_LOADtype>
+@@ -1249,7 +1249,7 @@
+ 		<name>*SIG_CTRL_MUXA3</name>
+ 		<init>341</init>
+ 		<end>382</end>
+-		<color_Itype>255#000#000</color_Itype>
++		<color_Itype>100#100#100</color_Itype>
+ 		<color_Rtype>255#0#0</color_Rtype>
+ 		<color_Jtype>100#100#100</color_Jtype>
+ 		<color_LOADtype>100#100#100</color_LOADtype>
+@@ -1264,7 +1264,7 @@
+ 		<name>*SIG_CTRL_MUXA4</name>
+ 		<init>440</init>
+ 		<end>410</end>
+-		<color_Itype>255#000#000</color_Itype>
++		<color_Itype>100#100#100</color_Itype>
+ 		<color_Rtype>255#0#0</color_Rtype>
+ 		<color_Jtype>100#100#100</color_Jtype>
+ 		<color_LOADtype>100#100#100</color_LOADtype>
+@@ -1279,7 +1279,7 @@
+ 		<name>*REG3</name>
+ 		<init>390</init>
+ 		<end>415</end>
+-		<color_Itype>255#127#36</color_Itype>
++		<color_Itype>0#0#255</color_Itype>
+ 		<color_Rtype>0#191#255</color_Rtype>
+ 		<color_Jtype>100#100#100</color_Jtype>
+ 		<color_LOADtype>0#0#255</color_LOADtype>
+@@ -1324,11 +1324,11 @@
+ 		<name>*SIG_CTRL_MUXD2</name>
+ 		<init>263</init>
+ 		<end>365</end>
+-		<color_Itype>100#100#100</color_Itype>
++		<color_Itype>255#0#0</color_Itype>
+ 		<color_Rtype>100#100#100</color_Rtype>
+ 		<color_Jtype>100#100#100</color_Jtype>
+-		<color_LOADtype>100#100#100</color_LOADtype>
+-		<color_STOREtype>100#100#100</color_STOREtype>
++		<color_LOADtype>255#0#0</color_LOADtype>
++		<color_STOREtype>255#0#0</color_STOREtype>
+ 		<color_BRANCHtype>100#100#100</color_BRANCHtype>
+ 		<other_axis>565</other_axis>
+ 		<isMovingXaxis>false</isMovingXaxis>
